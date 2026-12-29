@@ -12,3 +12,5 @@
 - CI实测(run 52559858944)失败:Missing Unity License File,UNITY_LICENSE/EMAIL/PASSWORD secrets为空。Personal版离线手动激活已被Unity关闭,CI/本地构建都需要Unity账号登录激活。
 - Codex审查修复枚举byte/NetworkList字段初始化/SetConnectionData;我核对NGO1.8.1文档改运行时AddNetworkPrefab注册预制体。
 - CI改手动触发,等许可secrets再跑。
+- 本机Unity Editor下载中(4.15G,带宽约1.8MB/s,分段续传;曾因/tmp tmpfs 512M写满失败一次,已改workspace续传)。Android模块677M同步下载。
+- 代码全部完成并推送,APK唯一卡点=Unity许可(需sen的Unity账号)。
