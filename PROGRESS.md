@@ -14,3 +14,5 @@
 - CI改手动触发,等许可secrets再跑。
 - 本机Unity Editor下载中(4.15G,带宽约1.8MB/s,分段续传;曾因/tmp tmpfs 512M写满失败一次,已改workspace续传)。Android模块677M同步下载。
 - 代码全部完成并推送,APK唯一卡点=Unity许可(需sen的Unity账号)。
+- 本机Unity 2022.3.62f1 Editor下载解压完成,-version验证通过。-createManualActivationFile可生成.alf,但日志:No ULF license found / Token not found;Personal离线激活已被Unity关闭,仍需sen Unity账号登录激活。
+- Android模块pkg已下载(677M),待许可后装入Editor/Data/PlaybackEngines/AndroidPlayer并补SDK/NDK/JDK。
