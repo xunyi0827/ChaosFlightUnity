@@ -33,6 +33,14 @@ namespace ChaosFlight
             CreateUI();
             SetupEnvironment();
             LanDiscovery.StartListen();
+            var nm = NetworkManager.Singleton;
+            if (nm != null)
+            {
+                var playerPrefab = Resources.Load<GameObject>("Player");
+                var gameStatePrefab = Resources.Load<GameObject>("GameState");
+                if (playerPrefab != null) nm.AddNetworkPrefab(playerPrefab);
+                if (gameStatePrefab != null) nm.AddNetworkPrefab(gameStatePrefab);
+            }
         }
 
         private void SetupEnvironment()

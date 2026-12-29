@@ -2,10 +2,10 @@ using UnityEngine;
 
 namespace ChaosFlight
 {
-    public enum ItemType { None, Meal, Drink, Blanket, Extinguisher }
-    public enum NeedType { None, Meal, Drink, Blanket, Calm }
-    public enum EventKind { None, Turbulence, Luggage, Fire, Rowdy }
-    public enum GamePhase { Lobby, Playing, Finished }
+    public enum ItemType : byte { None, Meal, Drink, Blanket, Extinguisher }
+    public enum NeedType : byte { None, Meal, Drink, Blanket, Calm }
+    public enum EventKind : byte { None, Turbulence, Luggage, Fire, Rowdy }
+    public enum GamePhase : byte { Lobby, Playing, Finished }
 
     public static class Layout
     {

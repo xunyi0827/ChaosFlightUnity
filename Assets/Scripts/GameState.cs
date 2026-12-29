@@ -32,7 +32,7 @@ namespace ChaosFlight
         public NetworkVariable<float> TimeLeft = new NetworkVariable<float>(180f);
         public NetworkVariable<float> Tilt = new NetworkVariable<float>(0f);
 
-        public NetworkList<PassengerData> Passengers;
+        public NetworkList<PassengerData> Passengers = new NetworkList<PassengerData>();
 
         private float _nextEventTime;
         private float _nextNeedTime;
@@ -40,7 +40,6 @@ namespace ChaosFlight
         void Awake()
         {
             Instance = this;
-            Passengers = new NetworkList<PassengerData>();
         }
 
         public override void OnNetworkSpawn()

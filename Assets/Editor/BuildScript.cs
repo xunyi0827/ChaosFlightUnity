@@ -98,15 +98,14 @@ namespace ChaosFlight.Editor
             var nmGo = new GameObject("NetworkManager");
             var nm = nmGo.AddComponent<NetworkManager>();
             var utp = nmGo.AddComponent<UnityTransport>();
-            utp.ConnectionData.Port = 7777;
+            utp.SetConnectionData("127.0.0.1", 7777);
             nm.NetworkConfig.NetworkTransport = utp;
             
             var playerPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Resources/Player.prefab");
             var gameStatePrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Resources/GameState.prefab");
 
             nm.NetworkConfig.PlayerPrefab = playerPrefab;
-            nm.NetworkConfig.Prefabs.Add(new NetworkPrefab { Prefab = playerPrefab });
-            nm.NetworkConfig.Prefabs.Add(new NetworkPrefab { Prefab = gameStatePrefab });
+            // Prefabs registered at runtime via NetworkManager.AddNetworkPrefab in Bootstrap.Awake
             nm.NetworkConfig.EnableSceneManagement = false;
             nm.NetworkConfig.TickRate = 30;
 
