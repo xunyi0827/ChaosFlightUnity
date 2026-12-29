@@ -8,3 +8,7 @@
 - 审查修复:ClientNetworkTransform命名空间、EventSystem缺失、房间列表每帧重建、Solo自动开局、HUD挡触摸、CabinBuilder静态Destroy、鼠标点击误触互动。
 - 联机选型:Netcode for GameObjects 1.8.1(官方,主机权威,UnityTransport UDP直连局域网,无需服务器);房间发现UDP广播47777+IP兜底。
 - Unity 2022.3.62f1 Editor+Android模块后台下载中(~1.8MB/s)。
+- GitHub公开仓库 https://github.com/xunyi0827/ChaosFlightUnity 已推送。
+- CI实测(run 52559858944)失败:Missing Unity License File,UNITY_LICENSE/EMAIL/PASSWORD secrets为空。Personal版离线手动激活已被Unity关闭,CI/本地构建都需要Unity账号登录激活。
+- Codex审查修复枚举byte/NetworkList字段初始化/SetConnectionData;我核对NGO1.8.1文档改运行时AddNetworkPrefab注册预制体。
+- CI改手动触发,等许可secrets再跑。
